@@ -6,7 +6,9 @@ Conseguida en el repositorio de datasets de [kaggle](https://www.kaggle.com/data
 - Número de filas iniciales: $4600$
 - Número de columnas iniciales: $29$
 
-A partir de las 29 categorias obtenidas inicialmente: `Track`, `Album Name`, `Artist`, `Release Date`, `ISRC`, `All Time Rank`, `Track Score`, `Spotify Streams`, `Spotify Popularity`, `YouTube Views`, `TikTok Views`, `AirPlay Spins`, `SiriusXM Spins`, `Pandora Streams`, `Soundcloud Streams`, `Shazam Counts`, `Explicit Track`
+A partir de las 29 categorias obtenidas inicialmente se realizó una limpieza, para deshacernos de aquellas columnas que no eran primordiales o que contenían valores nulos. Nuestro dataset final tomó las siguientes columnas: `Track`, `Album Name`, `Artist`, `Release Date`, `ISRC`, `All Time Rank`, `Track Score`, `Spotify Streams`, `Spotify Popularity`, `YouTube Views`, `TikTok Views`, `AirPlay Spins`, `SiriusXM Spins`, `Pandora Streams`, `Soundcloud Streams`, `Shazam Counts`, `Explicit Track'
+
+En cuanto a llave primaria, inicialmente se pensó en utilizar el nombre de una canción, pero esto es una idea totalmente errónea, dado que pueden existir canciones con nombres iguales, pertenecientes a distintos artistas. Es así que aprovechamos en utilizar el `ISRC` como llave primaria, el cual significa [International Standard Recording Code](http://isrc.ifpi.org/), un código único asociado a canciones, concepto que se encaja a una llave primaria PK. 
 
 ## 2. Análisis de datos
 
