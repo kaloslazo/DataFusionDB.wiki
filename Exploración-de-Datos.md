@@ -10,6 +10,8 @@ A partir de las 29 categorias obtenidas inicialmente se realizó una limpieza, p
 
 En cuanto a llave primaria, inicialmente se pensó en utilizar el nombre de una canción, pero esto es una idea totalmente errónea, dado que pueden existir canciones con nombres iguales, pertenecientes a distintos artistas. Es así que aprovechamos en utilizar el `ISRC` como llave primaria, el cual significa [International Standard Recording Code](http://isrc.ifpi.org/), un código único asociado a canciones, concepto que se encaja a una llave primaria PK. 
 
+Por último, se decidió eliminar todas las filas que tengan por lo menos algún valor nulo, esto hizo que pasemos de $4600$ filas iniciales con $29$ a $661$ filas con elementos no nulos y $17$ columnas. Si bien la cantidad de datos perdidas es mucha igual contamos con más de $500$ registros para probar nuestras estructuras de datos. 
+
 ## 2. Análisis de datos
 
 ## 3. 
