@@ -1,5 +1,5 @@
 ## Objetivo del proyecto
-Nuestro principal objetivo es diseñar e implementar un sistema de gestión de bases de datos que tenga la capacidad de almacenar y recuperar datos de manera **eficiente** utilizando técnicas avanzadas de organización de archivos como árboles AVL, Extensible Hashing, y una tercera técnica (cambiar cuando se defina). 
+Nuestro principal objetivo es diseñar e implementar un sistema de gestión de bases de datos que tenga la capacidad de almacenar y recuperar datos de manera **eficiente** utilizando técnicas avanzadas de organización de archivos como árboles AVL, Extendible Hashing, y Sequential Files.
 
 El sistema debe soportar la gestión de datos provenientes de al menos dos conjuntos de datos reales, comenzando con información sobre las canciones más escuchadas en Spotify durante el año 2024 y (cambiar cuando dataset se defina). Así mismo este sistrema debe de contar con una Graphical User Interface (GUI) amigable e intuitiva para el usuario, que reciba instrucciones de consulta SQL y transmita la acción a la estructura correspondiente, mínimamente necesitamos la inserción, eliminación y búsqueda de registros tanto por llave primaria como por rango.
 
