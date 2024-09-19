@@ -1,6 +1,25 @@
 Para este proyecto se han utilizado 3 Estructuras de Datos en memoria secundaria diferentes:
 - Sequential File
-- Avl File
+- AVL File
 - Extendible Hashing
 
 Esto se ha realizado para poder comparar la eficiencia de cada una de estas estructuras al indexar una base de datos.
+
+## Sequential File
+
+El Sequential File es...
+
+## AVL File
+
+El AVL File es la versión de memoria secundaria del AVL Tree.
+Consiste en un árbol autobalanceado que se asegura de que la búsqueda siempre tenga complejidad logarítmica.
+Sin embargo, se produce un costo adicional respecto a los inserts y deletes puesto que las rotaciones requieren más accesos a memoria secundaria.
+
+*El AVL File requiere:*
+- Un Header para almacenar el puntero al root y el front del Free List.
+- Un puntero al hijo izquierdo y derecho en cada nodo.
+- Un puntero usado para el Free List en cada nodo.
+
+## Extendible Hashing
+
+El Extendible Hashing es...
