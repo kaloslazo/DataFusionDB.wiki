@@ -20,6 +20,8 @@ Sin embargo, se produce un costo adicional respecto a los inserts y deletes pues
 - Un puntero al hijo izquierdo y derecho en cada nodo.
 - Un puntero usado para el Free List en cada nodo.
 
+*Operaciones en AVL File:*
+
 ## Extendible Hashing
 
 El Extendible Hashing es...
