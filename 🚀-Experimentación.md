@@ -10,8 +10,34 @@ Todos estos resultados fueron tomados con un Dataset de 100,000 registros.
 
 ## Resultados
 
+### Creación
+
 |                    | Tiempo (ms) | N. Accesos |
 |--------------------|-------------|------------|
 | Sequential File    |             |            |
-| AVL File           | 6,541       | 1,668,080  |
+| AVL File           | 6,128       | 1,668,080  |
+| Extendible Hashing |             |            |
+
+### Búsqueda
+
+|                    | Tiempo (ms) | N. Accesos |
+|--------------------|-------------|------------|
+| Sequential File    |             |            |
+| AVL File           | 0.065       | 17         |
+| Extendible Hashing |             |            |
+
+### Inserción
+
+|                    | Tiempo (ms) | N. Accesos |
+|--------------------|-------------|------------|
+| Sequential File    |             |            |
+| AVL File           | 696         | 199407     |
+| Extendible Hashing |             |            |
+
+### Eliminación
+
+|                    | Tiempo (ms) | N. Accesos |
+|--------------------|-------------|------------|
+| Sequential File    |             |            |
+| AVL File           | 704         | 199422     |
 | Extendible Hashing |             |            |
