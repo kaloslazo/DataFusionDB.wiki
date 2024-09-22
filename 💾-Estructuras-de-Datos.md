@@ -50,11 +50,9 @@ Record find(TK key, int node_pos) {
 
 **Inserción:** $O(logn)$
 
-Para la inserción se realiza la misma técnica de descenso recursivo que en la búsqueda.
-
-Detenemos una vez que llegamos a un nodo vacío $(-1)$. Utilizamos un free list para reusar posiciones.
-
-Después de haber realizado la inserción, llamamos a `balance()` en cada nodo al retornar en la recursión.
+1. Para la inserción se realiza la misma técnica de descenso recursivo que en la búsqueda.
+2. Detenemos una vez que llegamos a un nodo vacío $(-1)$. Utilizamos un free list para reusar posiciones.
+3. Después de haber realizado la inserción, llamamos a `balance()` en cada nodo al retornar en la recursión.
 
 **Eliminación:** $O(logn)$
 
@@ -62,6 +60,7 @@ Después de haber realizado la inserción, llamamos a `balance()` en cada nodo a
 2. Una vez que se encuentra, se evalúa si tiene 0 o 1 hijo, o, 2 hijos.
 - Si tiene 0 o 1 hijo, agregamos el nodo al freelist y enlazamos su padre con el posible hijo.
 - Si tiene 2 hijos, tomamos el sucesor (mínimo del subarbol derecho), copiamos su valor en el nodo que queríamos borrar originalmente, y llamamos `remove()` sobre el sucesor (no puede tener 2 hijos).
+3. Llamamos a `balance()` en cada nodo al retornar en la recursión.
 
 ## Extendible Hashing
 
