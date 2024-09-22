@@ -18,7 +18,7 @@ Se realizaron múltiples ejecuciones para cada test y se tomaron los valores pro
 | Extendible Hashing |             |            |
 
 
-|                    | Tiempo (ms) | N. Accesos |
+| Búsqueda           | Tiempo (ms) | N. Accesos |
 |--------------------|-------------|------------|
 | Sequential File    |             |            |
 | AVL File           | 0.065       | 17         |
