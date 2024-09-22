@@ -15,6 +15,8 @@ El AVL File es la versión de memoria secundaria del AVL Tree.
 Consiste en un árbol autobalanceado que se asegura de que la búsqueda siempre tenga complejidad logarítmica.
 Sin embargo, se produce un costo adicional respecto a los inserts y deletes puesto que las rotaciones requieren más accesos a memoria secundaria.
 
+Es una estructura ideal cuando se realizar múchas búsquedas y updates, pero es una mala elección si se realizan muchos inserts y deletes.
+
 *El AVL File requiere:*
 - Un Header para almacenar el puntero al root y el front del Free List.
 - Un puntero al hijo izquierdo y derecho en cada nodo.
@@ -30,6 +32,8 @@ Para levantar el índice rápidamente, podemos aplicar la siguiente estrategia:
 2. Insertamos el registro que está en la mitad (que sería el candidato a root)
 3. Partimos el array recursivamente en dos mitades y continuamos insertando **sin hacer balanceo**. De esta manera cada nodo estará cerca a su posición ideal.
 4. Finalmente, iteramos postorder todo el árbol y llamamos `balance()` en cada nodo para asegurar la complejidad $O(logn)$ para la búsqueda.
+
+Esta estrategia nos permite armar el índice AVL rápidamente, ya que insertar manualmente cada nodo y balancear cada vez es demasiado lento en memoria secundaria.
 
 **Búsqueda:** $O(logn)$
 
