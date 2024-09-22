@@ -7,6 +7,7 @@ Se tomaron métricas de tiempo y número de accesos a memoria secundaria respect
 - Eliminación
 
 Todos estos resultados fueron tomados con un Dataset de 100,000 registros.
+Se realizaron múltiples ejecuciones para cada test y se tomaron los valores promedios.
 
 ## Resultados
 
