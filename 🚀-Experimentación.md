@@ -11,15 +11,12 @@ Se realizaron múltiples ejecuciones para cada test y se tomaron los valores pro
 
 ## Resultados
 
-### Creación
-
-|                    | Tiempo (ms) | N. Accesos |
+| Creación           | Tiempo (ms) | N. Accesos |
 |--------------------|-------------|------------|
 | Sequential File    |             |            |
 | AVL File           | 6,128       | 1,668,080  |
 | Extendible Hashing |             |            |
 
-### Búsqueda
 
 |                    | Tiempo (ms) | N. Accesos |
 |--------------------|-------------|------------|
@@ -27,17 +24,15 @@ Se realizaron múltiples ejecuciones para cada test y se tomaron los valores pro
 | AVL File           | 0.065       | 17         |
 | Extendible Hashing |             |            |
 
-### Inserción
 
-|                    | Tiempo (ms) | N. Accesos |
+| Inserción          | Tiempo (ms) | N. Accesos |
 |--------------------|-------------|------------|
 | Sequential File    |             |            |
-| AVL File           | 696         | 199,407     |
+| AVL File           | 696         | 199,407    |
 | Extendible Hashing |             |            |
 
-### Eliminación
 
-|                    | Tiempo (ms) | N. Accesos |
+| Eliminación        | Tiempo (ms) | N. Accesos |
 |--------------------|-------------|------------|
 | Sequential File    |             |            |
 | AVL File           | 704         | 199,422     |
