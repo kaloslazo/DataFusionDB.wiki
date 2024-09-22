@@ -20,7 +20,7 @@ Sin embargo, se produce un costo adicional respecto a los inserts y deletes pues
 - Un puntero al hijo izquierdo y derecho en cada nodo.
 - Un puntero usado para el Free List en cada nodo.
 
-*Operaciones en AVL File:*
+### Operaciones en AVL File
 
 **Creación del Índice:** Para levantar el índice rápidamente, podemos aplicar la siguiente estrategia:
 
@@ -29,7 +29,31 @@ Sin embargo, se produce un costo adicional respecto a los inserts y deletes pues
 3. Partimos el array en dos mitades y continuamos insertando **sin hacer balanceo**, de esta manera cada nodo estará cerca a su posición ideal.
 4. Finalmente, iteramos postorder y llamamos `balance()` en cada nodo para asegurar la complejidad $O(logn)$ para la búsqueda.
 
-**Búsqueda**
+**Búsqueda:**
+
+Para la búsqueda, simplemente descendemos recursivamente desde el root hasta llegar al elemento con la key deseada.
+```c++
+Record find(TK key, int node_pos) {
+    if (node_pos == -1) return Record(); // retornar null
+    Record node = readRecord(node_pos);
+
+    if (key == node.key())
+        return node;
+    else if (key < node.key())
+        return find(key, node.left);
+    else
+        return find(key, node.right);
+}
+```
+
+**Inserción:**
+
+Para la inserción se realiza la misma técnica de descenso recursivo que en la búsqueda.
+
+Detenemos una vez que llegamos a un nodo vacío $(-1)$. Utilizamos un free list para reusar posiciones.
+
+Después de haber realizado la inserción, llamamos a `balance()` en cada nodo al retornar en la recursión.
+
 
 ## Extendible Hashing
 
