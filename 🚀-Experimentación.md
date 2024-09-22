@@ -32,7 +32,7 @@ Se realizaron múltiples ejecuciones para cada test y se tomaron los valores pro
 |                    | Tiempo (ms) | N. Accesos |
 |--------------------|-------------|------------|
 | Sequential File    |             |            |
-| AVL File           | 696         | 199407     |
+| AVL File           | 696         | 199,407     |
 | Extendible Hashing |             |            |
 
 ### Eliminación
@@ -40,5 +40,5 @@ Se realizaron múltiples ejecuciones para cada test y se tomaron los valores pro
 |                    | Tiempo (ms) | N. Accesos |
 |--------------------|-------------|------------|
 | Sequential File    |             |            |
-| AVL File           | 704         | 199422     |
+| AVL File           | 704         | 199,422     |
 | Extendible Hashing |             |            |
