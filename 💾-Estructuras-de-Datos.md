@@ -22,14 +22,16 @@ Sin embargo, se produce un costo adicional respecto a los inserts y deletes pues
 
 ### Operaciones en AVL File
 
-**Creación del Índice:** Para levantar el índice rápidamente, podemos aplicar la siguiente estrategia:
+**Creación del Índice:** $O(nlogn)$
+
+Para levantar el índice rápidamente, podemos aplicar la siguiente estrategia:
 
 1. Leemos el csv y lo ordenamos en la memoria RAM.
 2. Insertamos el registro que está en la mitad (que sería el candidato a root)
 3. Partimos el array en dos mitades y continuamos insertando **sin hacer balanceo**, de esta manera cada nodo estará cerca a su posición ideal.
 4. Finalmente, iteramos postorder y llamamos `balance()` en cada nodo para asegurar la complejidad $O(logn)$ para la búsqueda.
 
-**Búsqueda:**
+**Búsqueda:** $O(logn)$
 
 Para la búsqueda, simplemente descendemos recursivamente desde el root hasta llegar al elemento con la key deseada.
 ```c++
@@ -46,7 +48,7 @@ Record find(TK key, int node_pos) {
 }
 ```
 
-**Inserción:**
+**Inserción:** $O(logn)$
 
 Para la inserción se realiza la misma técnica de descenso recursivo que en la búsqueda.
 
@@ -54,6 +56,12 @@ Detenemos una vez que llegamos a un nodo vacío $(-1)$. Utilizamos un free list 
 
 Después de haber realizado la inserción, llamamos a `balance()` en cada nodo al retornar en la recursión.
 
+**Eliminación:** $O(logn)$
+
+1. Para la eliminación se realiza primero una búsqueda del nodo.
+2. Una vez que se encuentra, se evalúa si tiene 0 o 1 hijo, o, 2 hijos.
+- Si tiene 0 o 1 hijo, agregamos el nodo al freelist y enlazamos su padre con el posible hijo.
+- Si tiene 2 hijos, tomamos el sucesor (mínimo del subarbol derecho), copiamos su valor en el nodo que queríamos borrar originalmente, y llamamos `remove()` sobre el sucesor (no puede tener 2 hijos).
 
 ## Extendible Hashing
 
