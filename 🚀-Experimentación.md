@@ -40,3 +40,8 @@ Se realizaron múltiples ejecuciones para cada test y se tomaron los valores pro
 | Sequential File    |             |            |
 | AVL File           | 704         | 199,422    |
 | Extendible Hashing |             |            |
+
+=============================================
+
+## Gráficos
+
