@@ -26,8 +26,10 @@ Sin embargo, se produce un costo adicional respecto a los inserts y deletes pues
 
 1. Leemos el csv y lo ordenamos en la memoria RAM.
 2. Insertamos el registro que está en la mitad (que sería el candidato a root)
-3. Partimos el array en dos mitades y continuamos insertando el elemento del medio, de esta manera cada nodo estará cerca a su posición ideal.
+3. Partimos el array en dos mitades y continuamos insertando **sin hacer balanceo**, de esta manera cada nodo estará cerca a su posición ideal.
 4. Finalmente, iteramos postorder y llamamos `balance()` en cada nodo para asegurar la complejidad $O(logn)$ para la búsqueda.
+
+**Búsqueda**
 
 ## Extendible Hashing
 
