@@ -11,6 +11,7 @@ Todos estos resultados fueron tomados con un Dataset de 100,000 registros.
 ## Resultados
 
 |                    | Tiempo (ms) | N. Accesos |
+|--------------------|-------------|------------|
 | Sequential File    |             |            |
-| AVL File           | 6,457       | 12'567,726 |
+| AVL File           | 6,541       | 1,668,080  |
 | Extendible Hashing |             |            |
