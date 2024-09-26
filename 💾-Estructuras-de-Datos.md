@@ -7,7 +7,42 @@ Esto se ha realizado para poder comparar la eficiencia de cada una de estas estr
 
 ## Sequential File
 
-El Sequential File es...
+El **Sequential File** es una estructura de datos que organiza los registros en un archivo de manera secuencial. Los registros están almacenados en orden ascendente según una clave (key) determinada. Este archivo principal se complementa con un archivo auxiliar que se utiliza para insertar nuevos registros sin necesidad de reorganizar inmediatamente el archivo principal.
+
+### Características:
+
+- Los registros en el archivo principal están ordenados, lo que permite realizar búsquedas más eficientes, normalmente utilizando búsqueda binaria.
+- Para evitar reescrituras costosas cada vez que se inserta un nuevo registro, se utiliza un archivo auxiliar no ordenado. Los nuevos registros se añaden a este archivo hasta que alcanza un límite definido, momento en el que se lleva a cabo una operación de **merge** para combinar los registros de ambos archivos, ordenarlos y actualizar el archivo principal.
+- Esta estructura es eficiente para búsquedas y permite realizar inserciones de manera rápida en el archivo auxiliar, pero la operación de **merge** puede ser costosa si el archivo auxiliar se llena con frecuencia.
+
+### Operaciones en Sequential File:
+
+#### **Inserción:**
+
+1. El registro se inserta en el archivo auxiliar si este no ha alcanzado su tamaño máximo.
+2. Si el archivo auxiliar está lleno, se procede a la operación de **merge**, donde los registros del archivo principal y auxiliar se combinan y ordenan para crear un nuevo archivo principal.
+   
+   Complejidad: $O(1)$
+
+#### **Búsqueda:**
+
+1. La búsqueda en el archivo principal se realiza mediante búsqueda binaria, dado que los registros están ordenados. 
+2. Si no se encuentra el registro en el archivo principal, se realiza una búsqueda lineal en el archivo auxiliar, ya que este no está ordenado.
+
+   Complejidad: $O(log n)$ en el archivo principal y $O(m)$ en el archivo auxiliar, donde $n$ es el número de registros en el archivo principal y $m$ es el número de registros en el archivo auxiliar.
+
+#### **Eliminación:**
+
+1. Se busca el registro a eliminar tanto en el archivo principal como en el auxiliar.
+2. Si se encuentra en el archivo auxiliar, se elimina directamente. Si está en el archivo principal, el archivo debe reescribirse sin el registro eliminado.
+3. El archivo auxiliar se reconstruye después de una eliminación para mantener la consistencia.
+
+   Complejidad: $O(n)$.
+
+#### **Merge:**
+
+El proceso de **merge** combina los registros del archivo principal y auxiliar, los ordena y luego los escribe nuevamente en el archivo principal. Es una operación costosa y su complejidad es $O(n \log n)$, debido a la necesidad de ordenar los registros.
+
 
 ## AVL File
 
