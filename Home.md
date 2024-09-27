@@ -2,7 +2,7 @@
 
 ## Tabla de Contenidos
 
-1. **Introducción**
+1. **Inicio**
    - 1.1 Objetivo del Proyecto
    - 1.2 Alcance del Proyecto
    - 1.3 Metodología
@@ -16,4 +16,6 @@
      - 2.2.1 Definición
      - 2.2.2 Operaciones Básicas
      - 2.2.3 Casos de Uso
+3. **Exploración de datos**
+
 
