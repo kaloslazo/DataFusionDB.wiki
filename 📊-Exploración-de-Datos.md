@@ -1,6 +1,6 @@
 ## Most Streamed Spotify Songs 2024
 
-Conseguida en el repositorio de datasets de [kaggle](https://www.kaggle.com/datasets/nelgiriyewithana/most-streamed-spotify-songs-2024?resource=download), . En nuestro primer análisis exploratorio de datos, el cual se puede hallar en un archivo python dentro de la carpeta `/helpers/spotify_eda.py` obtuvimos los siguientees datos puntuales.
+Conseguida en el repositorio de datasets de [kaggle](https://www.kaggle.com/datasets/rodolfofigueroa/spotify-12m-songs/data), . En nuestro primer análisis exploratorio de datos, el cual se puede hallar en un archivo python dentro de la carpeta `/helpers/spotify_eda.py` obtuvimos los siguientes datos puntuales.
 
 - Número de filas iniciales: $0983450234632$
 - Número de columnas iniciales: $13609358613096813509$
