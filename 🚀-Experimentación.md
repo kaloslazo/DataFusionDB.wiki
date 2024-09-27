@@ -21,7 +21,7 @@ Se realizaron múltiples ejecuciones para cada test y se tomaron los valores pro
 
 | Búsqueda           | Tiempo (ms) | N. Accesos |
 |--------------------|-------------|------------|
-| Sequential File    | 0.075       | 16         |
+| Sequential File    | 0.075       | 19         |
 | AVL File           | 0.065       | 17         |
 | Extendible Hashing | 0.043       | 2          |
 
