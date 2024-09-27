@@ -110,4 +110,30 @@ Al igual que en la inserción, la complejidad de accesos a memoria secundaria es
 
 ## Extendible Hashing
 
-El Extendible Hashing es...
+Extendible Hashing es una estructura de datos dinámica que se utiliza para manejar las inserciones y búsquedas eficientes en una base de datos, especialmente cuando el tamaño del conjunto de datos puede cambiar con el tiempo. Esta técnica emplea un directorio de punteros a 'buckets' donde los datos están almacenados, la clave de su adaptabilidad es la capacidad de dividir los 'buckets' que se llenan, aumentando selectivamente la profundidad local de los 'buckets' afectados sin rehashing todos los datos.
+Algoritmo de Inserción:
+
+Pasos:
+
+- Calcular el hash de la clave para determinar el bucket correspondiente.
+- Si el bucket no está lleno, insertar el registro.
+- Si el bucket está lleno, dividir el bucket.
+- Incrementar la profundidad local del bucket.
+- Redistribuir las entradas según el nuevo hash.
+- Si es necesario, duplicar el tamaño del directorio.
+
+**Algoritmo de Eliminación:**
+
+Pasos:
+
+- Calcular el hash de la clave para encontrar el bucket.
+- Eliminar el registro del bucket.
+- Si el bucket está vacío, considerar la posibilidad de combinarlo con un bucket hermano y disminuir el tamaño del directorio.
+
+**Algoritmo de Búsqueda:**
+
+Pasos:
+
+- Calcular el hash de la clave.
+- Seguir el puntero del directorio al bucket correspondiente.
+- Buscar en el bucket el registro deseado.
