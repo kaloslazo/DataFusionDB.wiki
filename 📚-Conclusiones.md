@@ -1,0 +1,1 @@
+Tras haber realizado el proyecto, podemos llegar a las siguientes conclusiones
