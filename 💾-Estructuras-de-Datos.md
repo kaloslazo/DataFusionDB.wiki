@@ -119,21 +119,21 @@ Extendible Hashing es una estructura de datos dinámica que se utiliza para mane
 `k = bucket size`  
 `v = number of overflow buckets`
 
-- Obtener el hash de la clave para identificar el bucket adecuado.
-- Si el bucket tiene espacio, insertar el dato.
-- Si el bucket está lleno, realizar una división del bucket.
-- Aumentar la profundidad local del bucket dividido.
-- Reorganizar los datos de acuerdo con el nuevo valor hash.
-- Si es necesario, ampliar el tamaño del directorio.
+1. Obtener el hash de la clave para identificar el bucket adecuado.
+2. Si el bucket tiene espacio, insertar el dato.
+3. Si el bucket está lleno, realizar una división del bucket.
+4. Aumentar la profundidad local del bucket dividido.
+5. Reorganizar los datos de acuerdo con el nuevo valor hash.
+6. Si hace falta duplicar el directorio.
 
 **Eliminación:** $$O(kv)$$
 
-- Generar el hash de la clave para localizar el bucket.
-- Eliminar el dato dentro del bucket.
-- Si el bucket queda vacío, evaluar si puede fusionarse con un bucket vecino y reducir el tamaño del directorio si corresponde.
+1. Generar el hash de la clave para localizar el bucket.
+2. Eliminar el dato dentro del bucket.
+3. Si el bucket queda vacío, evaluar si puede fusionarse con un bucket vecino y reducir el grado local para ahorrar espacio.
 
 **Búsqueda:** $$O(kv)$$
 
-- Calcular el hash de la clave.
-- Usar el puntero del directorio para acceder al bucket correspondiente.
-- Examinar el bucket para encontrar el dato buscado.
+1. Calcular el hash de la clave.
+2. Usar el puntero del directorio para acceder al bucket correspondiente.
+3. Examinar el bucket para encontrar el dato buscado.
