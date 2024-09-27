@@ -45,4 +45,4 @@ Se realizaron múltiples ejecuciones para cada test y se tomaron los valores pro
 
 ## Gráficos
 
-**![<graph>](https://i.imghippo.com/files/DkgJ91727420412.png)**
+**![<graph>](https://i.imghippo.com/files/RBiRv1727420888.png)**
