@@ -15,7 +15,7 @@ Se realizaron múltiples ejecuciones para cada test y se tomaron los valores pro
 |--------------------|-------------|------------|
 | Sequential File    |             |            |
 | AVL File           | 6,128       | 1,668,080  |
-| Extendible Hashing |             |            |
+| Extendible Hashing | 11,6744     | 1,613,563  |
 
 =============================================
 
@@ -23,7 +23,7 @@ Se realizaron múltiples ejecuciones para cada test y se tomaron los valores pro
 |--------------------|-------------|------------|
 | Sequential File    |             |            |
 | AVL File           | 0.065       | 17         |
-| Extendible Hashing |             |            |
+| Extendible Hashing | 0.000043    | 2          |
 
 =============================================
 
@@ -31,7 +31,7 @@ Se realizaron múltiples ejecuciones para cada test y se tomaron los valores pro
 |--------------------|-------------|------------|
 | Sequential File    |             |            |
 | AVL File           | 696         | 199,407    |
-| Extendible Hashing |             |            |
+| Extendible Hashing | 0.000091    | 3          |
 
 =============================================
 
@@ -39,7 +39,7 @@ Se realizaron múltiples ejecuciones para cada test y se tomaron los valores pro
 |--------------------|-------------|------------|
 | Sequential File    |             |            |
 | AVL File           | 704         | 199,422    |
-| Extendible Hashing |             |            |
+| Extendible Hashing | 0.00013     | 3          |
 
 =============================================
 
