@@ -13,7 +13,7 @@ Se realizaron múltiples ejecuciones para cada test y se tomaron los valores pro
 
 | Creación           | Tiempo (ms) | N. Accesos |
 |--------------------|-------------|------------|
-| Sequential File    | 0,973       | 100,000    |
+| Sequential File    | 973         | 100,000    |
 | AVL File           | 6,128       | 1,668,080  |
 | Extendible Hashing | 11,6744     | 1,613,563  |
 
