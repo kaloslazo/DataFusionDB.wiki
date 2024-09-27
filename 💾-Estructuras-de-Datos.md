@@ -112,7 +112,7 @@ Al igual que en la inserción, la complejidad de accesos a memoria secundaria es
 
 ## Extendible Hashing
 
-Extendible Hashing es una estructura de datos dinámica que se utiliza para manejar las inserciones y búsquedas eficientes en una base de datos, especialmente cuando el tamaño del conjunto de datos puede cambiar con el tiempo. Esta técnica emplea un directorio de punteros a 'buckets' donde los datos están almacenados, la clave de su adaptabilidad es la capacidad de dividir los 'buckets' que se llenan, aumentando selectivamente la profundidad local de los 'buckets' afectados sin rehashing todos los datos.
+Extendible Hashing es una estructura de datos dinámica que se utiliza para manejar las inserciones y búsquedas eficientes en una base de datos, especialmente cuando el tamaño del conjunto de datos puede cambiar con el tiempo. Esta técnica emplea un directorio de punteros a 'buckets' donde los datos están almacenados, la clave de su adaptabilidad es la capacidad de dividir los 'buckets' que se llenan, aumentando la profundidad local de los 'buckets' afectados sin hacerle rehashing todos los datos.
 
 **Inserción:** $$O(kv)$$
 
