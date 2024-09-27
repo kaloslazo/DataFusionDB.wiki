@@ -108,32 +108,32 @@ La complejidad de accesos a memoria secundaria es $O(n)$, debido a que `balance(
 
 Al igual que en la inserción, la complejidad de accesos a memoria secundaria es $O(n)$, debido a que `balance()` debe obtener la altura recursivamente. Se termina llamando a la función `height()` en cada nodo cuando se balancea el nodo root.
 
+
+
 ## Extendible Hashing
 
 Extendible Hashing es una estructura de datos dinámica que se utiliza para manejar las inserciones y búsquedas eficientes en una base de datos, especialmente cuando el tamaño del conjunto de datos puede cambiar con el tiempo. Esta técnica emplea un directorio de punteros a 'buckets' donde los datos están almacenados, la clave de su adaptabilidad es la capacidad de dividir los 'buckets' que se llenan, aumentando selectivamente la profundidad local de los 'buckets' afectados sin rehashing todos los datos.
-Algoritmo de Inserción:
 
-Pasos:
+**Inserción:** $$O(kv)$$
 
-- Calcular el hash de la clave para determinar el bucket correspondiente.
-- Si el bucket no está lleno, insertar el registro.
-- Si el bucket está lleno, dividir el bucket.
-- Incrementar la profundidad local del bucket.
-- Redistribuir las entradas según el nuevo hash.
-- Si es necesario, duplicar el tamaño del directorio.
+`k = bucket size`  
+`v = overflow buckets`
 
-**Algoritmo de Eliminación:**
+- Obtener el hash de la clave para identificar el bucket adecuado.
+- Si el bucket tiene espacio, insertar el dato.
+- Si el bucket está lleno, realizar una división del bucket.
+- Aumentar la profundidad local del bucket dividido.
+- Reorganizar los datos de acuerdo con el nuevo valor hash.
+- Si es necesario, ampliar el tamaño del directorio.
 
-Pasos:
+**Eliminación:** $$O(kv)$$
 
-- Calcular el hash de la clave para encontrar el bucket.
-- Eliminar el registro del bucket.
-- Si el bucket está vacío, considerar la posibilidad de combinarlo con un bucket hermano y disminuir el tamaño del directorio.
+- Generar el hash de la clave para localizar el bucket.
+- Eliminar el dato dentro del bucket.
+- Si el bucket queda vacío, evaluar si puede fusionarse con un bucket vecino y reducir el tamaño del directorio si corresponde.
 
-**Algoritmo de Búsqueda:**
-
-Pasos:
+**Búsqueda:** $$O(kv)$$
 
 - Calcular el hash de la clave.
-- Seguir el puntero del directorio al bucket correspondiente.
-- Buscar en el bucket el registro deseado.
+- Usar el puntero del directorio para acceder al bucket correspondiente.
+- Examinar el bucket para encontrar el dato buscado.
