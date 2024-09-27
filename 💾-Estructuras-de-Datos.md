@@ -117,7 +117,7 @@ Extendible Hashing es una estructura de datos dinámica que se utiliza para mane
 **Inserción:** $$O(kv)$$
 
 `k = bucket size`  
-`v = overflow buckets`
+`v = number of overflow buckets`
 
 - Obtener el hash de la clave para identificar el bucket adecuado.
 - Si el bucket tiene espacio, insertar el dato.
